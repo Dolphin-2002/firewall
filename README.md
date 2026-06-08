@@ -1,4 +1,4 @@
-# fwall — Firewall Audit & Port Security Scanner
+# souts — Firewall Audit & Port Security Scanner
 
 A CLI tool that scans a host for open TCP/UDP ports, explains what each port does, assesses whether it's safe to be open, and gives you specific, actionable recommendations.
 
